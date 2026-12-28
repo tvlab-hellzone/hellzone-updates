@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "build_version": "0.3.3",
+  "build_version": "0.3.4",
   "source": "step1 BUILD_INFO.json 2026-12-27",
   "policy": "runtime-pull only; never commit third-party zips/source; fetch fails closed on null url/sha256",
   "addons": [
@@ -68,6 +68,19 @@
       "notes": "re-pinned: backup 2.1.3 rolled off mirror, omega current 2.1.2"
     },
     {
+      "id": "plugin.video.crunchyroll",
+      "version": "3.9.3",
+      "tier": "A",
+      "source": "github-smirgol",
+      "url": "https://github.com/smirgol/plugin.video.crunchyroll/archive/refs/tags/3.9.3.zip",
+      "sha256": "2711a6976a246d6807cad6d82bd51a0e77d784478920b135022739129be393f6",
+      "notes": "community, not official; device-code login crunchyroll.com/activate, premium required per addon.xml; deps inputstreamhelper+requests already pinned; Widevine L1/L3 cap untested on TCL",
+      "url_status": "verified-2026-12-28",
+      "sha256_status": "verified-2026-12-28",
+      "emulator_skip": false,
+      "emulator_skip_reason": null
+    },
+    {
       "id": "plugin.video.pov",
       "version": "6.12.16",
       "tier": "A",
@@ -89,6 +102,19 @@
       "url_status": "verified-2026-12-27",
       "sha256": "3e79b35ff103bf86cb99747dd092e22565af269d571beadab7ab40f86e9238dc",
       "sha256_status": "verified-2026-12-27",
+      "emulator_skip": false,
+      "emulator_skip_reason": null
+    },
+    {
+      "id": "plugin.video.tubitv",
+      "version": "2026.12.14",
+      "tier": "A",
+      "source": "official-kodi-repo-omega",
+      "url": "https://mirrors.kodi.tv/addons/omega/plugin.video.tubitv/plugin.video.tubitv-2026.12.14.zip",
+      "sha256": "8265888e8e5e91a2ce6d159ebed29adca4c968e6a67a2ef7a275e1e157f6f0fb",
+      "notes": "no SlyGuy Tubi exists (checked slyguy addons.xml 2026-12-28); official omega, free no login",
+      "url_status": "verified-2026-12-28",
+      "sha256_status": "verified-2026-12-28",
       "emulator_skip": false,
       "emulator_skip_reason": null
     },
@@ -399,6 +425,19 @@
       "emulator_skip_reason": null
     },
     {
+      "id": "script.module.skipbuttons",
+      "version": "2026.12.8",
+      "tier": "A",
+      "source": "official-kodi-repo-omega",
+      "url": "https://mirrors.kodi.tv/addons/omega/script.module.skipbuttons/script.module.skipbuttons-2026.12.8.zip",
+      "sha256": "c8ede77097e760b276e31048f218ef81ec9d90ee4891d782dedd88052c667ed4",
+      "notes": "Tubi dependency",
+      "url_status": "verified-2026-12-28",
+      "sha256_status": "verified-2026-12-28",
+      "emulator_skip": false,
+      "emulator_skip_reason": null
+    },
+    {
       "id": "script.module.slyguy",
       "version": "0.87.13",
       "tier": "A",
@@ -419,6 +458,19 @@
       "url_status": "verified-2026-12-27",
       "sha256": "dd8c8f17c3c8e8a87b700d2c076f6771a81b08e3ba313bb5c64ddc1500788d8b",
       "sha256_status": "verified-2026-12-27",
+      "emulator_skip": false,
+      "emulator_skip_reason": null
+    },
+    {
+      "id": "script.module.t1mlib",
+      "version": "4.0.9",
+      "tier": "A",
+      "source": "official-kodi-repo-omega",
+      "url": "https://mirrors.kodi.tv/addons/omega/script.module.t1mlib/script.module.t1mlib-4.0.9.zip",
+      "sha256": "ae450f7ef246f9c5dfc05f07de0fbdf4f7a7e88e44314943fa5a6534b17bfe88",
+      "notes": "Tubi dependency",
+      "url_status": "verified-2026-12-28",
+      "sha256_status": "verified-2026-12-28",
       "emulator_skip": false,
       "emulator_skip_reason": null
     },
@@ -533,6 +585,19 @@
       "emulator_skip": false,
       "emulator_skip_reason": null,
       "notes": "login on device only; no credentials in repo"
+    },
+    {
+      "id": "slyguy.pluto.tv.provider",
+      "version": "0.7.13",
+      "tier": "A",
+      "source": "slyguy.uk",
+      "url": "https://slyguy.uk/.repo/repository.slyguy/slyguy.pluto.tv.provider/slyguy.pluto.tv.provider-0.7.13.zip",
+      "sha256": "6a77d6dfdfc052066cd939ef0fdf24809e5770aa7dfa47c20113dd413e2f830b",
+      "notes": "existing SlyGuy repo, no duplicate repo; free live channels, no login; dep script.module.slyguy>=0.87.5 already pinned 0.87.13",
+      "url_status": "verified-2026-12-28",
+      "sha256_status": "verified-2026-12-28",
+      "emulator_skip": false,
+      "emulator_skip_reason": null
     }
   ]
 }
