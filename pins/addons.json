@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "build_version": "0.1.0",
+  "build_version": "0.1.1",
   "source": "step1 BUILD_INFO.json 2026-12-27",
   "policy": "runtime-pull only; never commit third-party zips/source; fetch fails closed on null url/sha256",
   "addons": [
