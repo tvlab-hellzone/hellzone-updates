@@ -10,15 +10,15 @@
     },
     {
       "id": "script.hellzone.wizard",
-      "version": "0.2.0",
-      "path": "repo/script.hellzone.wizard/script.hellzone.wizard-0.2.0.zip",
-      "sha256": "456ce46593123e047a155874b357a77e45586d7063cf4d3ea889b4f6d7086b1d"
+      "version": "0.2.1",
+      "path": "repo/script.hellzone.wizard/script.hellzone.wizard-0.2.1.zip",
+      "sha256": "bf9397787311e0f4a553a691d6d801b8e77e451a260d7db493450ecc380eab96"
     },
     {
       "id": "script.hellzone.signin",
-      "version": "0.4.1",
-      "path": "repo/script.hellzone.signin/script.hellzone.signin-0.4.1.zip",
-      "sha256": "ccd9b0868bd24cbf970e1595bf417f4b04bc972e56fb0f198ceb36cc1f15aa55"
+      "version": "0.4.2",
+      "path": "repo/script.hellzone.signin/script.hellzone.signin-0.4.2.zip",
+      "sha256": "b646b85558895bf2d15262cef638190ebc56e8892868b63019fdd5ce54934e9a"
     }
   ],
   "overlay_files": [
