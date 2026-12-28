@@ -12,7 +12,6 @@ HellZone is a personal build assembled from other people's work. Full credit to 
 - Certifi
 - Character Encoding Detector
 - CocoJoe
-- CocoScrapers
 - Daniel Fairhead
 - Diggz
 - Dropbox
@@ -27,7 +26,6 @@ HellZone is a personal build assembled from other people's work. Full credit to 
 - Leonard Richardson
 - Lincoln Loop
 - lynxstrike
-- Magneto
 - marcelveldt
 - marcelveldt and others
 - mgonzales
@@ -45,7 +43,6 @@ HellZone is a personal build assembled from other people's work. Full credit to 
 - Team Kodi
 - Tomaz Solc
 - Tomi Pieviläinen
-- Umbrella
 - urllib3
 - xulek
 - Yaron de Leeuw
