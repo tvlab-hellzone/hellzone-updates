@@ -10,9 +10,9 @@
     },
     {
       "id": "script.hellzone.wizard",
-      "version": "0.2.3",
-      "path": "repo/script.hellzone.wizard/script.hellzone.wizard-0.2.3.zip",
-      "sha256": "565d9ccec74a5a0ed3c548e7f0ea8fe257f60c66a69e208943012e5db787deb6"
+      "version": "0.2.4",
+      "path": "repo/script.hellzone.wizard/script.hellzone.wizard-0.2.4.zip",
+      "sha256": "81e96c1ffe008ec79313f3d6b913d1da6bf6673579cf6c6d314e6123faa0f1d2"
     },
     {
       "id": "script.hellzone.signin",
