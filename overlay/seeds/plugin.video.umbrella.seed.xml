@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Non-secret first-run seed. umbrella.externalWarning=true stops the
+     External Providers help dialog (control.py syncAccounts checks it).
+     provider.external.* pre-selects CocoScrapers as external provider.
+     indicators/scrobble mirror Umbrella's own new-profile init, which is
+     skipped when settings.xml already exists. No logins/keys. -->
+<settings version="2">
+    <setting id="umbrella.externalWarning">true</setting>
+    <setting id="provider.external.enabled">true</setting>
+    <setting id="external_provider.name">cocoscrapers</setting>
+    <setting id="external_provider.module">script.module.cocoscrapers</setting>
+    <setting id="indicators.alt">0</setting>
+    <setting id="indicators">Local</setting>
+    <setting id="scrobble.source">0</setting>
+    <setting id="scrobble">Local</setting>
+</settings>
