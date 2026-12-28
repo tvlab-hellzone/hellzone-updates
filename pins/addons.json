@@ -5,30 +5,6 @@
   "policy": "runtime-pull only; never commit third-party zips/source; fetch fails closed on null url/sha256",
   "addons": [
     {
-      "id": "game.controller.ps.dualanalog",
-      "version": "1.0.42",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/game.controller.ps.dualanalog/game.controller.ps.dualanalog-1.0.42.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "7fbd1fe375d1e0efbf83b65440f6dd69f4b973fbecbee992f2ce3fa88f9192cd",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": true,
-      "emulator_skip_reason": "binary/no-x86-platform"
-    },
-    {
-      "id": "game.controller.snes",
-      "version": "1.0.43",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/game.controller.snes/game.controller.snes-1.0.43.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "6090ad81d55cf7e113b6828d4b8c234d55c24924ac72d85b22b46507c92f3ce6",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": true,
-      "emulator_skip_reason": "binary/no-x86-platform"
-    },
-    {
       "id": "inputstream.adaptive",
       "version": "21.5.25",
       "tier": "A",
@@ -40,66 +16,6 @@
       "emulator_skip": true,
       "emulator_skip_reason": "binary/no-x86-platform",
       "notes": "binary: TV armeabi-v7a platform zip; emulator-skip"
-    },
-    {
-      "id": "metadata.album.universal",
-      "version": "3.1.20",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/metadata.album.universal/metadata.album.universal-3.1.20.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "604d8c5cf4acd34dd41281fa8b6342211de1dd55345f5cc2cab62148004c19ed",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
-      "id": "metadata.artists.universal",
-      "version": "4.3.24",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/metadata.artists.universal/metadata.artists.universal-4.3.24.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "8d82ab5579781bdd662b5e6e884b5058371905c8a9b4b299d55c232dd43ca120",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
-      "id": "metadata.common.fanart.tv",
-      "version": "3.6.5",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/metadata.common.fanart.tv/metadata.common.fanart.tv-3.6.5.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "dca3799b6fbdc2f8995fff22fc43cce1c33da8f30b7ab5d277f0a9ae1deb8b6a",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
-      "id": "metadata.generic.albums",
-      "version": "1.0.21",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/metadata.generic.albums/metadata.generic.albums-1.0.21.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "c85c847268c34e88c63eca2da2571bd675b5402242b2b3ddd2a1895f00b8a9f1",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
-      "id": "metadata.generic.artists",
-      "version": "1.0.21",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/metadata.generic.artists/metadata.generic.artists-1.0.21.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "24015ceffc7ac810f7d3b8550a44504498b7b3a8f7b575bc1cafc184d99e02a6",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
     },
     {
       "id": "metadata.themoviedb.org.python",
@@ -265,18 +181,6 @@
       "notes": "re-pinned: backup 1.0.0012 rolled off mirror, omega current 0.0.24"
     },
     {
-      "id": "resource.uisounds.titan.modern",
-      "version": "1.0.0",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/resource.uisounds.titan.modern/resource.uisounds.titan.modern-1.0.0.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "ae8f9e71c1056d6db28d498c19a44bde9359ce5ceb1b184b16be3fb3b5055122",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
       "id": "script.module.addon.signals",
       "version": "0.0.6+matrix.1",
       "tier": "A",
@@ -361,30 +265,6 @@
       "emulator_skip_reason": null
     },
     {
-      "id": "script.module.dropbox",
-      "version": "10.3.1+matrix.1",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/script.module.dropbox/script.module.dropbox-10.3.1+matrix.1.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "5a954c48be820fa3e5fee2bf29cdf3befd46b4b02c92de1a8f7f8231032424e6",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
-      "id": "script.module.future",
-      "version": "1.0.0+matrix.1",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/script.module.future/script.module.future-1.0.0+matrix.1.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "609ed33eec1ecef8b301e81909f6a089ce8ec017c9c08b711ca6603185fbc81f",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
       "id": "script.module.idna",
       "version": "3.10.0",
       "tier": "A",
@@ -433,18 +313,6 @@
       "emulator_skip_reason": null
     },
     {
-      "id": "script.module.pyqrcode",
-      "version": "1.2.1+matrix.4",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/script.module.pyqrcode/script.module.pyqrcode-1.2.1+matrix.4.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "3bd98699099b531ba8175a3822536927eeaac111d7cb9d12e1f0ed707b020899",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
       "id": "script.module.qrcode",
       "version": "6.1.0+matrix.3",
       "tier": "A",
@@ -488,18 +356,6 @@
       "url": "https://mirrors.kodi.tv/addons/omega/script.module.simpleeval/script.module.simpleeval-0.9.13.zip",
       "url_status": "verified-2026-12-27",
       "sha256": "191591b4da84aad32e01a96be0c989ba1a96ffe3be15b28cdd2152eb6927bced",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
-      "id": "script.module.simplejson",
-      "version": "3.19.1+matrix.1",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/script.module.simplejson/script.module.simplejson-3.19.1+matrix.1.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "7cf5d7000d9f07370f951a51e387b17ebcaf99d33341f376123dda1183858d19",
       "sha256_status": "verified-2026-12-27",
       "emulator_skip": false,
       "emulator_skip_reason": null
@@ -597,18 +453,6 @@
       "url": "https://mirrors.kodi.tv/addons/omega/service.upnext/service.upnext-1.5.1.zip",
       "url_status": "verified-2026-12-27",
       "sha256": "80b001583aca519c76a0b14165d23b57ec7fe1c2a204b4f443972e795c01fac1",
-      "sha256_status": "verified-2026-12-27",
-      "emulator_skip": false,
-      "emulator_skip_reason": null
-    },
-    {
-      "id": "service.xbmc.versioncheck",
-      "version": "0.5.30+matrix.1",
-      "tier": "A",
-      "source": "official-kodi-repo-omega",
-      "url": "https://mirrors.kodi.tv/addons/omega/service.xbmc.versioncheck/service.xbmc.versioncheck-0.5.30+matrix.1.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "d76f4b61787369666b8f0646004807aef6ccdc62fcc0c3ffb98e7eba6a9713fd",
       "sha256_status": "verified-2026-12-27",
       "emulator_skip": false,
       "emulator_skip_reason": null
