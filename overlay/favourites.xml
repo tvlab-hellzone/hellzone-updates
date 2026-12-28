@@ -9,5 +9,5 @@
      per step2/favourites/REBUILD.md, no plugin URLs hand-invented for them.
      Path format per TMDB Helper wiki: info=seasons&tmdb_type=tv&tmdb_id=ID -->
 <favourites>
-  <favourite name="South Park" thumb="https://image.tmdb.org/t/p/w780/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg">ActivateWindow(videos,&quot;plugin://plugin.video.themoviedb.helper/?info=seasons&amp;tmdb_type=tv&amp;tmdb_id=2190&quot;,return)</favourite>
+  <favourite name="South Park" thumb="https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg">ActivateWindow(videos,&quot;plugin://plugin.video.themoviedb.helper/?info=seasons&amp;tmdb_type=tv&amp;tmdb_id=2190&quot;,return)</favourite>
 </favourites>
