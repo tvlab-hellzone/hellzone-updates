@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HellZone favourites seed: installed only if userdata/favourites.xml
+     is absent (never clobbers Seth's own favourites).
+     South Park collapsed to ONE show favourite (Seth 2026-12-27):
+     opens TMDB Helper seasons (tmdb_id 2190, verified themoviedb.org/tv/2190)
+     -> seasons -> episodes with corresponding art. Replaces the 5 dead
+     local-file episode favourites (8x06/8x01/8x13/8x12/8x11) from Step 1.
+     Fallout / Adult Swim deliberately NOT included: still capture-needed
+     per step2/favourites/REBUILD.md, no plugin URLs hand-invented for them.
+     Path format per TMDB Helper wiki: info=seasons&tmdb_type=tv&tmdb_id=ID -->
+<favourites>
+  <favourite name="South Park">ActivateWindow(videos,&quot;plugin://plugin.video.themoviedb.helper/?info=seasons&amp;tmdb_type=tv&amp;tmdb_id=2190&quot;,return)</favourite>
+</favourites>
