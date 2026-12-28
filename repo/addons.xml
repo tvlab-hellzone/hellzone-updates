@@ -16,20 +16,20 @@
     <license>MIT</license>
   </extension>
 </addon>
-<addon id="script.hellzone.wizard" name="HellZone Installer" version="0.2.9" provider-name="HellZone">
+<addon id="script.hellzone.wizard" name="HellZone Installer" version="0.2.10" provider-name="HellZone">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
   <extension point="xbmc.python.script" library="default.py" />
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">One-tap HellZone build installer. Downloads, verifies, then installs; rolls back on failure.</summary>
-    <description lang="en_GB">Installs the pinned HellZone build (41 add-ons), seeds, favourites, sign-in and update add-ons from the public update channel. Every download is sha256-verified and staged before anything on the TV changes. Logins and existing settings are never touched. No credentials are stored or sent.</description>
+    <description lang="en_GB">Installs the pinned HellZone build (43 add-ons), seeds, favourites, sign-in and update add-ons from the public update channel. Every download is sha256-verified and staged before anything on the TV changes. Logins and existing settings are never touched. No credentials are stored or sent.</description>
     <platform>all</platform>
     <assets><icon>resources/icon.png</icon></assets>
     <license>MIT</license>
   </extension>
 </addon>
-<addon id="script.hellzone.signin" name="HellZone Sign-in" version="0.4.10" provider-name="HellZone">
+<addon id="script.hellzone.signin" name="HellZone Sign-in" version="0.4.11" provider-name="HellZone">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.qrcode" optional="true" />
