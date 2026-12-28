@@ -16,7 +16,7 @@
     <license>MIT</license>
   </extension>
 </addon>
-<addon id="script.hellzone.wizard" name="HellZone Installer" version="0.2.2" provider-name="HellZone">
+<addon id="script.hellzone.wizard" name="HellZone Installer" version="0.2.3" provider-name="HellZone">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
