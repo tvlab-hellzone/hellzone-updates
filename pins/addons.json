@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "build_version": "0.3.8",
+  "build_version": "0.3.10",
   "source": "step1 BUILD_INFO.json 2026-12-27",
   "policy": "runtime-pull only; never commit third-party zips/source; fetch fails closed on null url/sha256",
   "addons": [
@@ -74,7 +74,7 @@
       "source": "github-smirgol",
       "url": "https://github.com/smirgol/plugin.video.crunchyroll/archive/refs/tags/3.9.3.zip",
       "sha256": "2711a6976a246d6807cad6d82bd51a0e77d784478920b135022739129be393f6",
-      "notes": "community, not official; device-code login crunchyroll.com/activate, premium required per addon.xml; deps inputstreamhelper+requests already pinned; Widevine L1/L3 cap untested on TCL",
+      "notes": "community, not official; device-code login crunchyroll.com/activate, premium required per addon.xml; declared deps inputstreamhelper+requests pinned; vendored cloudscraper native interpreter needs script.module.pyparsing (pinned 0.3.9, Seth error Dec 28); Widevine L1/L3 cap untested on TCL",
       "url_status": "verified-2026-12-28",
       "sha256_status": "verified-2026-12-28",
       "emulator_skip": false,
@@ -363,6 +363,19 @@
       "emulator_skip": false,
       "emulator_skip_reason": null,
       "notes": "dependency audit 2026-12-27: optional import of plugin.video.youtube + script.module.inputstreamhelper, was missing"
+    },
+    {
+      "id": "script.module.pyparsing",
+      "version": "3.1.1",
+      "tier": "A",
+      "source": "official-kodi-repo-omega",
+      "url": "https://mirrors.kodi.tv/addons/omega/script.module.pyparsing/script.module.pyparsing-3.1.1.zip",
+      "url_status": "verified-2026-12-28",
+      "sha256": "d513d6d1ff1186b855d671a78b8a5a078f5a21c7728a2d758f820a1a1d389c32",
+      "sha256_status": "verified-2026-12-28",
+      "emulator_skip": false,
+      "emulator_skip_reason": null,
+      "notes": "Crunchyroll vendored cloudscraper native interpreter imports pyparsing; undeclared upstream, missing caused Seth sign-in error Dec 28 2026"
     },
     {
       "id": "script.module.qrcode",
