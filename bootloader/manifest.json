@@ -16,9 +16,9 @@
     },
     {
       "id": "script.hellzone.signin",
-      "version": "0.4.0",
-      "path": "repo/script.hellzone.signin/script.hellzone.signin-0.4.0.zip",
-      "sha256": "e7f2701cffe59199802fdba1b0439e7973ea76981a3c3620ace84b99d3f0c71b"
+      "version": "0.4.1",
+      "path": "repo/script.hellzone.signin/script.hellzone.signin-0.4.1.zip",
+      "sha256": "ccd9b0868bd24cbf970e1595bf417f4b04bc972e56fb0f198ceb36cc1f15aa55"
     }
   ],
   "overlay_files": [
