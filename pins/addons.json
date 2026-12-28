@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "build_version": "0.1.6",
+  "build_version": "0.1.7",
   "source": "step1 BUILD_INFO.json 2026-12-27",
   "policy": "runtime-pull only; never commit third-party zips/source; fetch fails closed on null url/sha256",
   "addons": [
@@ -301,6 +301,19 @@
       "emulator_skip_reason": null
     },
     {
+      "id": "script.module.inputstreamhelper",
+      "version": "0.8.6",
+      "tier": "A",
+      "source": "official-kodi-repo-omega",
+      "url": "https://mirrors.kodi.tv/addons/omega/script.module.inputstreamhelper/script.module.inputstreamhelper-0.8.6.zip",
+      "url_status": "verified-2026-12-27",
+      "sha256": "326ff6182802c7fc3967df254823c84ba39eedacae03b1349eb4acafcb231801",
+      "sha256_status": "verified-2026-12-27",
+      "emulator_skip": false,
+      "emulator_skip_reason": null,
+      "notes": "dependency audit 2026-12-27: optional import of plugin.video.youtube, was missing; Widevine/inputstream.adaptive helper"
+    },
+    {
       "id": "script.module.jurialmunkey",
       "version": "0.2.28",
       "tier": "A",
@@ -311,6 +324,19 @@
       "sha256_status": "verified-2026-12-27",
       "emulator_skip": false,
       "emulator_skip_reason": null
+    },
+    {
+      "id": "script.module.pysocks",
+      "version": "1.7.0+matrix.1",
+      "tier": "A",
+      "source": "official-kodi-repo-omega",
+      "url": "https://mirrors.kodi.tv/addons/omega/script.module.pysocks/script.module.pysocks-1.7.0+matrix.1.zip",
+      "url_status": "verified-2026-12-27",
+      "sha256": "fd043d04eecbd3f34e85a9ff35c4cdab57af8a6d6e6b90317806a0f72685c03b",
+      "sha256_status": "verified-2026-12-27",
+      "emulator_skip": false,
+      "emulator_skip_reason": null,
+      "notes": "dependency audit 2026-12-27: optional import of plugin.video.youtube + script.module.inputstreamhelper, was missing"
     },
     {
       "id": "script.module.qrcode",
