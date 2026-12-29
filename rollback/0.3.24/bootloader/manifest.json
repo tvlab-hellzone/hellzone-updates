@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "build_version": "0.3.24",
+  "local_addons": [
+    {
+      "id": "repository.hellzone",
+      "version": "0.1.1",
+      "path": "rollback/0.3.24/repo/repository.hellzone/repository.hellzone-0.1.1.zip",
+      "sha256": "a57eca59759a78ecd8b86b52b749996ec0ae05349a8e67887b2e7696821bf863"
+    },
+    {
+      "id": "script.hellzone.wizard",
+      "version": "0.2.44",
+      "path": "rollback/0.3.24/repo/script.hellzone.wizard/script.hellzone.wizard-0.2.44.zip",
+      "sha256": "47ee1ef8b5f24c4c73e91a93263624005d0f587393e66ec1ab29ae1edf0b58ed"
+    },
+    {
+      "id": "script.hellzone.signin",
+      "version": "0.4.50",
+      "path": "rollback/0.3.24/repo/script.hellzone.signin/script.hellzone.signin-0.4.50.zip",
+      "sha256": "88eed07577d6f58436821e7f2dbff7da50091bc13b1eb1c2d6fcfb9a6dd39afb"
+    }
+  ],
+  "overlay_files": [
+    {
+      "key": "umbrella_seed",
+      "path": "rollback/0.3.24/overlay/seeds/plugin.video.umbrella.seed.xml",
+      "sha256": "324a2ed4c4a64cf86661605b134fce83897217ec2bd14ff0e7cf012538846c51"
+    },
+    {
+      "key": "favourites",
+      "path": "rollback/0.3.24/overlay/favourites.xml",
+      "sha256": "a9944abdcf03e1a6fcfc4abac8ba4c20587d7ab1406b3afe498d3e868a0e9e8f"
+    },
+    {
+      "key": "credits",
+      "path": "rollback/0.3.24/overlay/credits.txt",
+      "sha256": "1bf884ed763b40fe7bd404319ed17048d5f2dd03e037917e7c0149f52faa8dcb"
+    }
+  ]
+}
