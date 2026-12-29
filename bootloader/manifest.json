@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "build_version": "0.3.16",
+  "build_version": "0.3.17",
   "local_addons": [
     {
       "id": "repository.hellzone",
@@ -10,15 +10,15 @@
     },
     {
       "id": "script.hellzone.wizard",
-      "version": "0.2.38",
-      "path": "repo/script.hellzone.wizard/script.hellzone.wizard-0.2.38.zip",
-      "sha256": "9486b8016e5c36178a0db05b15d0573cd80ce04ebdf2a14826efd6843d5379dd"
+      "version": "0.2.39",
+      "path": "repo/script.hellzone.wizard/script.hellzone.wizard-0.2.39.zip",
+      "sha256": "c24a410fbc4d026a4367109554f00781ec0e02ee66412eae31d0504f4b958756"
     },
     {
       "id": "script.hellzone.signin",
-      "version": "0.4.42",
-      "path": "repo/script.hellzone.signin/script.hellzone.signin-0.4.42.zip",
-      "sha256": "a20121436abe6d17d0e3a24cffe7f9941da99c570bb0cd951db270b37de8df00"
+      "version": "0.4.43",
+      "path": "repo/script.hellzone.signin/script.hellzone.signin-0.4.43.zip",
+      "sha256": "abb91dc39bd7268b7200699d4e553770fb2c7837a4537c1d671bebe382486888"
     }
   ],
   "overlay_files": [
