@@ -1,0 +1,48 @@
+Credits
+
+HellZone is a personal build assembled from other people's work. Full credit to the creators:
+
+- anxdpanic
+- bbaronSVK
+- Benjamin Peterson
+- berkhornet
+- BigNoid
+- Bob Ippolito
+- bromix
+- Certifi
+- Character Encoding Detector
+- CocoJoe
+- Daniel Fairhead
+- Diggz
+- Dropbox
+- Ed Schofield
+- finkleandeinhorn
+- Gustavo Niemeyer
+- im85288
+- Isaac Muse
+- jurialmunkey
+- Kim Davies
+- kodifitzwell
+- Leonard Richardson
+- Lincoln Loop
+- lynxstrike
+- marcelveldt
+- marcelveldt and others
+- mgonzales
+- Michael Nooner
+- MoojMidge
+- Olympia
+- Paul Ganssle
+- peak3d
+- Philipp Temminghoff (phil65)
+- Python Software Foundation
+- Rick Phillips (ruuk)
+- robweber
+- SiLVO
+- sualfred
+- Team Kodi
+- Tomaz Solc
+- Tomi Pieviläinen
+- urllib3
+- xulek
+- Yaron de Leeuw
