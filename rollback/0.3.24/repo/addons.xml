@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+<addon id="repository.hellzone" name="HellZone Repository" version="0.1.1" provider-name="HellZone">
+  <extension point="xbmc.addon.repository" name="HellZone Repository">
+    <dir>
+      <info compressed="false">https://raw.githubusercontent.com/tvlab-hellzone/hellzone-updates/main/repo/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/tvlab-hellzone/hellzone-updates/main/repo/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/tvlab-hellzone/hellzone-updates/main/repo/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">HellZone bootloader repository: installer, sign-in and update add-ons only.</summary>
+    <description lang="en_GB">Hosts only add-ons written for HellZone. Third-party add-ons are never hosted here; the installer pulls them from their original sources, sha256-pinned.</description>
+    <platform>all</platform>
+    <assets><icon>resources/icon.png</icon></assets>
+    <license>MIT</license>
+  </extension>
+</addon>
+<addon id="script.hellzone.wizard" name="HellZone Installer" version="0.2.44" provider-name="HellZone">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+  </requires>
+  <extension point="xbmc.python.script" library="default.py" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">One-tap HellZone build installer. Downloads, verifies, then installs; rolls back on failure.</summary>
+    <description lang="en_GB">Installs the pinned HellZone build (48 add-ons), seeds, favourites, sign-in and update add-ons from the public update channel. Every download is sha256-verified and staged before anything on the TV changes. Logins and existing settings are never touched. No credentials are stored or sent.</description>
+    <platform>all</platform>
+    <assets><icon>resources/icon.png</icon></assets>
+    <license>MIT</license>
+  </extension>
+</addon>
+<addon id="script.hellzone.signin" name="HellZone Sign-in" version="0.4.50" provider-name="HellZone">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="script.module.qrcode" optional="true" />
+  </requires>
+  <extension point="xbmc.python.script" library="default.py" />
+  <extension point="xbmc.service" library="service.py" start="startup" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Sign-in / Accounts, HellZone Update, NER boot splash + loop, stock/rollback switch. No credentials stored here.</summary>
+    <description lang="en_GB">Opens each service's own sign-in flow (QR / device code where the service offers it). This add-on stores no credentials; each service keeps its own login.</description>
+    <platform>all</platform>
+    <assets><icon>resources/icon.png</icon></assets>
+    <license>MIT</license>
+  </extension>
+</addon>
+</addons>
