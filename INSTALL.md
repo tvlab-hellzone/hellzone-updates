@@ -1,6 +1,6 @@
 # HellZone install (fresh Kodi, one URL)
 
-Build 0.3.26. Nothing here touches TV firmware; worst case is clearing
+Build 0.3.27. Nothing here touches TV firmware; worst case is clearing
 Kodi's data and running this again.
 
 1. Kodi > Settings > File manager > Add source:
