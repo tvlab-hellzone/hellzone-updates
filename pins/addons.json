@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "build_version": "0.3.28",
+  "build_version": "0.3.29",
   "source": "step1 BUILD_INFO.json 2026-12-27",
   "policy": "runtime-pull only; never commit third-party zips/source; fetch fails closed on null url/sha256",
   "addons": [
@@ -120,15 +120,16 @@
     },
     {
       "id": "plugin.video.umbrella",
-      "version": "6.8.04",
+      "version": "6.8.05",
       "tier": "A",
       "source": "umbrella-repo",
-      "url": "https://raw.githubusercontent.com/umbrellaplug/umbrellaplug.github.io/master/omega/zips/plugin.video.umbrella/plugin.video.umbrella-6.8.04.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "f1a599721c53d6c35c180734d5d004461979833c7f8b397e69aa617892eb1da4",
-      "sha256_status": "verified-2026-12-27",
+      "url": "https://raw.githubusercontent.com/umbrellaplug/umbrellaplug.github.io/master/zips/plugin.video.umbrella/plugin.video.umbrella-6.8.05.zip",
+      "url_status": "verified-2026-12-30",
+      "sha256": "55586751eb1b73b8ac0224e0861111ba82d564956073be1df8ee67f0a51e7be1",
+      "sha256_status": "verified-2026-12-30",
       "emulator_skip": false,
-      "emulator_skip_reason": null
+      "emulator_skip_reason": null,
+      "notes": "re-pinned 2026-12-30: upstream restructured omega/zips -> zips, 6.8.04 zip 404 (Seth update 404), current 6.8.05 in master/zips/addons.xml, zip addon.xml id/version verified"
     },
     {
       "id": "plugin.video.youtube",
@@ -182,16 +183,16 @@
     },
     {
       "id": "repository.umbrella",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "tier": "A",
       "source": "umbrella-repo",
-      "url": "https://raw.githubusercontent.com/umbrellaplug/umbrellaplug.github.io/master/matrix/zips/repository.umbrella/repository.umbrella-2.2.6.zip",
-      "url_status": "verified-2026-12-27",
-      "sha256": "faf3c8a3a2c4c1934a863d900796490628f8d15a69984c8946b91c215a1e0d18",
-      "sha256_status": "verified-2026-12-27",
+      "url": "https://raw.githubusercontent.com/umbrellaplug/umbrellaplug.github.io/master/zips/repository.umbrella/repository.umbrella-2.2.7.zip",
+      "url_status": "verified-2026-12-30",
+      "sha256": "a98f80a91259b2207d0f6f074911c344bb54d95ff25acf687dfe286630523a1e",
+      "sha256_status": "verified-2026-12-30",
       "emulator_skip": false,
       "emulator_skip_reason": null,
-      "notes": "zip top folder is repository.umbrellaplug.github.io/ not repository.umbrella/"
+      "notes": "re-pinned 2026-12-30: upstream restructured matrix/zips -> zips, 2.2.6 zip 404, current 2.2.7, zip top folder now repository.umbrella/, addon.xml id/version verified"
     },
     {
       "id": "resource.images.studios.coloured",
